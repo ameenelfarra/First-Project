@@ -1,0 +1,420 @@
+*{
+margin: 0px;
+padding:0px;
+box-sizing: border-box;
+}
+/* عشان مشترك في كل الديفات  بحطه فوق */
+.container{
+width: 80%;
+margin: auto;
+}
+.hero-header{
+   
+    background-color: skyblue;
+    
+}
+.logo{
+    float: right;
+}
+.logo img{
+    height: 100px;
+
+}
+.ul-link{
+    float: left;
+    list-style: none;
+    margin-top: 35px;
+
+}
+.ul-link li{
+    display: inline-block;
+    margin-left: 20px;
+}
+.ul-link li a{
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+    font-family: arial;
+}
+.ul-link .active{
+    background-color: yellow;
+    padding: 7px 30px;
+    border-radius: 15px;
+    transition: all 1s ease 0.5s;
+}
+.ul-link .active:hover{
+    background-color: black;
+}
+.ul-link .active a:hover{
+    
+    color: red;
+}
+.clear{
+    clear: both;
+}
+.section-one{
+    background-image: url('../images/stu.jpg');
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    height:100vh;
+    position: relative;
+    
+      
+/*      
+    vh راح يأخذ من حيز ال100 section  الي جوا ال   divل   margin لو انا اعملت   ,  margin  مابدي اعمل 
+    كله الي مأخذ   section   بدل ما انا اعمل عملية نقصان ل 
+  خلفية صورة padding-top: 120px; */
+                                      /* ,  لمين ؟ لأي اشي جواتك 
+   انزل من الهامش الداخلي جوا 120 */
+   margin-bottom: 50px;
+}
+.overlay{
+    padding-top:120px;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.30);
+     /* للطبقة الشفافة  padding-top: ; بعطي ال     */
+
+
+}
+
+/* هناك طريقة أخرى للطبقة الشفافة بالبيسودو ايلمينت  */
+
+/* .section-one ::after{
+   content: '';
+    width: 100%;
+    height: 100%;
+    background-color:rgba(0, 0, 0, 0.30);
+} */
+.data h1{
+    font-size:3rem;
+    margin-bottom:20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    font-family: arial;
+}
+.data p{
+    font-size:20px;
+     color: white;
+     line-height: 1.5;
+     latter-spacing:1;
+     margin-bottom: 30px;
+     font-family: arial;
+      width: 540px;
+}
+.data button{
+    padding: 10px 60px;
+    background-color: yellow;
+    color: #333;
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 30px;
+    border: none;
+    /* cursor:alias; */
+    /* cursor:auto; */
+    cursor: pointer;
+}
+.section-two{
+    padding:120px 0px;
+    background-color: #eee;
+    margin-bottom: 50px;
+}
+.boxs{
+    display: flex;
+}
+.boxs .box{
+    flex: 1;
+    background-color: #EBB02D;
+    padding: 10px;
+    transition: all 1s ease-in 1s;
+ 
+}
+.boxs .box:hover{
+    box-shadow: rgba(0, 0, 0,0.4) 0px 2px 7px,
+    rgba(0, 0, 0,0.3) 0px 6px 14px -1px,
+    rgba(0, 0, 0,0.3) 0px -3px 3px inset;
+    transform: translateY(-20px) skewY(5deg);
+}
+.boxs .box img{
+    width: 100px;
+    height: 100px;
+    /* عشان الصورة انلاين بدي اقله بلوك */
+display: block;
+margin: auto;
+
+
+}
+.boxs .box h1{
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: black;
+    font-family: arial;
+}
+.boxs .box p{
+    text-align: center;
+    font-size: 20px;
+    color: black;
+    line-height: 1.5;
+}
+.section-three{
+    padding: 120px 0px;
+    background-color: white;
+}
+.data-one{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.data-one h4{
+    margin-top: 7px;
+    text-align: center;
+    font-size: 3rem;
+       font-weight: bold;
+    color: black;
+    font-family: arial;
+}
+.data-one h4 i{
+    font-size: 40px;
+    color: brown;
+}
+.cards{
+    display: flex;
+    position: relative;
+}
+.cards .card{
+    flex: 1;
+    position: relative;
+    margin-left: 5px;
+}
+
+.cards .card .bg-im{
+    background-image: url('../images/project2026.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    block-size: cover;
+    min-height:230px;
+}
+.cards .card .content{
+    background-color: #eeeeee;
+    padding: 15px;
+    
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.cards .card .content h2{
+    font-size: 25px;
+    color: black;
+    margin-bottom: 20px;
+}
+.cards .card .content h4{
+    font-size: 23px;
+    color: red;
+    font-weight: bold;
+      margin-bottom: 25px;
+    font-family: regular !important;
+}
+
+.cards .card .content p{
+font-size: 21px;
+color: black;
+font-weight: 800;
+margin-bottom: 14px;
+}
+.cards .card .content button{
+ padding: 10px 60px;
+    background-color: yellow;
+    color: #333;
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+.cards .card span{
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding:10px 30px;
+    border-radius: 10px;
+    top: 0px;
+    left: 0px;
+     text-align: center;
+}
+   
+.sec-5{
+    background-image: url('../images/project2026.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 60vh;
+    position: relative;
+    background-attachment: fixed;
+}
+
+
+.sec-5 .overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.30);
+}
+.text-5{
+    text-align: center;
+}
+.text-5 h1{
+    font-size: 2em;
+    color: orange;
+
+}
+.text-5 p{
+    font-size: 1rem;
+    color: white;
+}
+.bags{
+    display: flex;
+    margin-top: 100px;
+}
+.bags .bag{
+    flex: 1;
+    display: flex;
+}
+.sec-5 .bag i{
+    font-size: 65px;
+    color: #EBB02D;
+    font-weight: 500;
+}
+.sec-5 .bag .number {
+    margin-right: 30px;
+    text-align: center;
+}
+.sec-5 .bag .number span{
+     font-size: 30px;
+    color: white;
+    font-weight: bold;   
+}
+.sec-5 .bag .number span::after{
+    content: '';
+    width:100px;
+    height: 3px;
+    background-color: red;
+    display:block;
+    margin: auto;
+  
+}
+.sec-5 .bag .number h5{
+    font-size: 25px;
+    color: white;
+    font-weight: bold;   
+    margin-top: 10px;
+}
+.parent-sec{
+    padding: 61px 0px;
+    background-color: #fff;
+    margin-bottom: 21px;
+
+}
+.cont-news{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.cont-news h2 .fa-arrow-right{
+    color: #f00;
+    
+}
+.cont-news h1{
+    color: #19A7CE;
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.parent-sec .parents-boxs{
+    display: flex;
+    flex-wrap: wrap;
+}
+.parents-boxs .parents-box{
+    width: 45%;
+    margin-left: 15px;
+    display: flex;
+    margin-bottom: 21px;
+
+}
+.parent-sec .parents-boxs .parents-box img{
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    flex: 0.5;
+    /* اعطيته 0.5 عشان الصورة مبينة عندي صغيرة */
+    margin-left: 20px;
+}
+.parent-sec .parents-boxs .parents-box .parents-content{
+    background-color: #eee;
+    padding: 15px;
+    flex: 4;
+}
+.parents-content h2{
+    font-size: 28px;
+    color: #000;
+    font-weight: 200;
+    margin-bottom: 12px;
+    word-spacing: 0.5px;
+}
+.parents-content p{
+   font-size: 17px;
+    color: #000;
+    font-family: arial;
+    text-align: justify;
+    margin-bottom: 10px;
+    font-weight: bold;
+   
+}
+.parents-content ul{
+    list-style: none;
+}
+.parents-content ul li{
+    display: inline-block;
+    margin-left: 21px;
+}
+.parents-content ul li i{
+    font-size: 21px;
+    color: #19A7CE;
+    font-weight: 500;
+    margin-left: 9px;
+
+}
+.parents-content ul li span{
+    font-size: 21px;
+    color: #000;
+    font-weight: 300;
+}
+.sec-6  {
+        background-color: #eeeeee;
+    padding:80px 0px;
+    }
+
+.sec-6 .container .divs{
+    display: flex;
+}
+.sec-6 .container .divs .pict1{
+    flex: 1;
+    margin-left: 30px;
+}
+
+.sec-6 .pict1 img{
+    width: 400px;
+    height: 300px;
+}
+.sec-6 .Time{
+    flex: 1;
+    background-color: white;
+       margin-left: 30px;
+}
+.sec-6 .enwan{
+    flex: 1;
+    background-color: white;
+       margin-left: 30px;
+}
